@@ -1,0 +1,19 @@
+{
+  "name": "alternate-credit-scoring",
+  "version": "1.0.0",
+  "description": "Alternate Credit Scoring System",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node backend/server.js"
+  },
+  "dependencies": {
+    "axios": "^1.15.1",
+    "cors": "^2.8.6",
+    "csv-parser": "^3.0.0",
+    "express": "^4.18.2",
+    "multer": "^1.4.5-lts.1",
+    "react-router-dom": "^7.14.1",
+    "recharts": "^3.8.1"
+  }
+}

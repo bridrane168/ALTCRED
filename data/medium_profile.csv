@@ -1,0 +1,10 @@
+date,amount,type,category,balanceAfter,billType,dueDate,paymentDate,status
+2024-01-01,40000,credit,salary,40000,,,
+2024-01-05,15000,debit,shopping,25000,,,
+2024-01-12,5000,debit,utilities,20000,electricity,2024-01-10,2024-01-12,late
+2024-02-01,42000,credit,salary,62000,,,
+2024-02-07,20000,debit,shopping,42000,,,
+2024-02-10,5000,debit,utilities,37000,electricity,2024-02-10,2024-02-13,late
+2024-03-01,38000,credit,salary,75000,,,
+2024-03-06,18000,debit,groceries,57000,,,
+2024-03-10,5000,debit,utilities,52000,electricity,2024-03-10,2024-03-10,paid
